@@ -1,0 +1,16 @@
+# Archivos de Sistema
+.DS_Store
+Thumbs.db
+
+# WordPress y Servidor
+wp-config.php
+*.log
+*.zip
+*.tar.gz
+
+# IDEs
+.vscode/
+.idea/
+
+# No subir la carpeta completa de node_modules si llegas a usarla
+node_modules/
